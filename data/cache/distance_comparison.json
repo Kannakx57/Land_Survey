@@ -1,0 +1,19 @@
+{
+  "pearson_r": 0.7472,
+  "spearman_rho": 0.7343,
+  "mean_knn_jaccard_agreement": 0.2772,
+  "k_nn": 10,
+  "sample_size": 1500,
+  "euclidean_quantiles": {
+    "min": 0.73,
+    "median": 3.804,
+    "p95": 5.49,
+    "max": 8.359
+  },
+  "gower_quantiles": {
+    "min": 0.027,
+    "median": 0.281,
+    "p95": 0.409,
+    "max": 0.667
+  }
+}

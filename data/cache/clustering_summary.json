@@ -1,0 +1,149 @@
+{
+  "k": 5,
+  "algorithm": "kmedoids",
+  "benchmark_sample_size": 2500,
+  "gower": {
+    "silhouette_score": 0.1198,
+    "davies_bouldin_score": 0.0,
+    "inertia": 434.62,
+    "clusters": [
+      {
+        "cluster": 0,
+        "total_parcels": 537,
+        "mean_urgency": 64.4,
+        "mean_area_mismatch": 28.66,
+        "mean_centroid_offset": 12.21,
+        "mean_vertex_disp": 17.25,
+        "mean_years_resurvey": 45.9,
+        "mean_mutations": 6.5,
+        "dominant_terrain": "Undulating Red/Laterite",
+        "dominant_land_use": "Kharif Single-Crop",
+        "resurvey_tier": "High Resurvey Urgency"
+      },
+      {
+        "cluster": 1,
+        "total_parcels": 689,
+        "mean_urgency": 60.1,
+        "mean_area_mismatch": 24.75,
+        "mean_centroid_offset": 10.82,
+        "mean_vertex_disp": 16.0,
+        "mean_years_resurvey": 46.8,
+        "mean_mutations": 5.0,
+        "dominant_terrain": "Plain Alluvial",
+        "dominant_land_use": "Double-Crop (Kharif+Rabi)",
+        "resurvey_tier": "High Resurvey Urgency"
+      },
+      {
+        "cluster": 2,
+        "total_parcels": 239,
+        "mean_urgency": 62.1,
+        "mean_area_mismatch": 26.68,
+        "mean_centroid_offset": 10.97,
+        "mean_vertex_disp": 15.93,
+        "mean_years_resurvey": 50.0,
+        "mean_mutations": 5.9,
+        "dominant_terrain": "Undulating Red/Laterite",
+        "dominant_land_use": "Kharif Single-Crop",
+        "resurvey_tier": "High Resurvey Urgency"
+      },
+      {
+        "cluster": 3,
+        "total_parcels": 524,
+        "mean_urgency": 59.7,
+        "mean_area_mismatch": 20.07,
+        "mean_centroid_offset": 11.54,
+        "mean_vertex_disp": 16.64,
+        "mean_years_resurvey": 50.3,
+        "mean_mutations": 6.5,
+        "dominant_terrain": "Plain Alluvial",
+        "dominant_land_use": "Kharif Single-Crop",
+        "resurvey_tier": "Medium Resurvey Urgency"
+      },
+      {
+        "cluster": 4,
+        "total_parcels": 511,
+        "mean_urgency": 56.2,
+        "mean_area_mismatch": 19.0,
+        "mean_centroid_offset": 10.25,
+        "mean_vertex_disp": 15.54,
+        "mean_years_resurvey": 48.5,
+        "mean_mutations": 5.2,
+        "dominant_terrain": "Plain Alluvial",
+        "dominant_land_use": "Kharif Single-Crop",
+        "resurvey_tier": "Medium Resurvey Urgency"
+      }
+    ]
+  },
+  "euclidean": {
+    "silhouette_score": 0.038,
+    "davies_bouldin_score": 3.593,
+    "inertia": 6895.34,
+    "clusters": [
+      {
+        "cluster": 0,
+        "total_parcels": 400,
+        "mean_urgency": 61.2,
+        "mean_area_mismatch": 22.8,
+        "mean_centroid_offset": 14.33,
+        "mean_vertex_disp": 17.61,
+        "mean_years_resurvey": 48.2,
+        "mean_mutations": 2.3,
+        "dominant_terrain": "Undulating Red/Laterite",
+        "dominant_land_use": "Double-Crop (Kharif+Rabi)",
+        "resurvey_tier": "High Resurvey Urgency"
+      },
+      {
+        "cluster": 1,
+        "total_parcels": 576,
+        "mean_urgency": 59.8,
+        "mean_area_mismatch": 27.48,
+        "mean_centroid_offset": 8.22,
+        "mean_vertex_disp": 14.33,
+        "mean_years_resurvey": 63.5,
+        "mean_mutations": 3.8,
+        "dominant_terrain": "Plain Alluvial",
+        "dominant_land_use": "Double-Crop (Kharif+Rabi)",
+        "resurvey_tier": "Medium Resurvey Urgency"
+      },
+      {
+        "cluster": 2,
+        "total_parcels": 704,
+        "mean_urgency": 59.4,
+        "mean_area_mismatch": 23.91,
+        "mean_centroid_offset": 10.5,
+        "mean_vertex_disp": 14.54,
+        "mean_years_resurvey": 42.8,
+        "mean_mutations": 5.1,
+        "dominant_terrain": "Plain Alluvial",
+        "dominant_land_use": "Kharif Single-Crop",
+        "resurvey_tier": "Medium Resurvey Urgency"
+      },
+      {
+        "cluster": 3,
+        "total_parcels": 385,
+        "mean_urgency": 60.8,
+        "mean_area_mismatch": 14.89,
+        "mean_centroid_offset": 11.66,
+        "mean_vertex_disp": 16.97,
+        "mean_years_resurvey": 50.2,
+        "mean_mutations": 15.1,
+        "dominant_terrain": "Plain Alluvial",
+        "dominant_land_use": "Kharif Single-Crop",
+        "resurvey_tier": "High Resurvey Urgency"
+      },
+      {
+        "cluster": 4,
+        "total_parcels": 435,
+        "mean_urgency": 61.4,
+        "mean_area_mismatch": 26.5,
+        "mean_centroid_offset": 12.82,
+        "mean_vertex_disp": 19.98,
+        "mean_years_resurvey": 33.7,
+        "mean_mutations": 4.2,
+        "dominant_terrain": "Hill Slope / Terrace",
+        "dominant_land_use": "Kharif Single-Crop",
+        "resurvey_tier": "High Resurvey Urgency"
+      }
+    ]
+  }
+}

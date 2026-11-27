@@ -1,0 +1,16 @@
+version: '3.8'
+
+services:
+  app:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    container_name: sih26010-bhu-nirdeshak
+    ports:
+      - "8000:8000"
+    environment:
+      - PYTHONUNBUFFERED=1
+      - RANDOM_SEED=2026
+    volumes:
+      - ./data:/app/data
+    restart: unless-stopped
